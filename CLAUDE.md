@@ -8,6 +8,7 @@ Este repositorio contiene lo necesario para construir el sitio de **Idekel Music
 
 | Ruta | Contenido | Uso |
 |---|---|---|
+| `docs/legal/` | Aviso de privacidad integral y simplificado, y textos del formulario | Publicar tal cual en `/aviso-de-privacidad` y junto a cada formulario; no reescribir |
 | `docs/brief.md` | Objetivo, públicos, mapa del sitio, contenido por página y pendientes | **Fuente principal** de qué construir |
 | `docs/sistema-de-diseno/README.md` | Sistema de marca completo: plataforma, identificadores, líneas por formato, color, tipografía, cuerdas, fotografía, iconos, retícula, plantillas y «No hacer» | **Reglas que no se rompen** |
 | `docs/sistema-de-diseno/tokens.json` | Tokens (color por formato, tipografía, espacio, retícula, cuerdas) | Variables de estilo |

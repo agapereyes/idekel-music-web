@@ -43,7 +43,7 @@ Versión 1 · 10 de diciembre de 2026 · Responsable: David Reyes Uribe (bajista
 | `/coro` | Idekel Coro (ceremonias, de usted) | `coro` · #8A55F0 | 2 |
 | `/nosotros` | Historia e integrantes | `music` | 1 |
 | `/contacto` | Cómo contratar | `music` | 1 |
-| `/aviso-de-privacidad` | Aviso de privacidad (si hay formulario) | `music` | marcador |
+| `/aviso-de-privacidad` | Aviso de privacidad integral: texto definitivo en `docs/legal/aviso-de-privacidad.md` (usar tal cual); tiene marcadores [POR CONFIRMAR] | `music` | 1 |
 | `/setlist` | App para elegir canciones (fase 2, ver §6) | formato contratado | 3 |
 
 Cada página de formato usa el favicon y `theme-color` de su carpeta en `assets/favicons/<formato>/` solo si el dueño lo aprueba; por defecto todo el sitio usa el de `music`.
@@ -116,7 +116,7 @@ Fotos de integrantes: por confirmar (con permiso de cada uno).
 ### 5.4 Contacto (`/contacto`)
 
 - Canal principal: botón de WhatsApp a 33 1193 6710 (`https://wa.me/523311936710?text=...`) con mensaje prellenado: «Hola, Idekel Music. Quiero cotizar <formato> para <tipo de celebración> el <fecha> en <lugar>.»
-- Formulario opcional (si se agrega, requiere aviso de privacidad): nombre, tipo de celebración, fecha, lugar/municipio, formato de interés, número de invitados, mensaje.
+- Formulario opcional (con el texto de aceptación y la casilla de boletines de `docs/legal/aviso-de-privacidad-simplificado.md`): nombre, tipo de celebración, fecha, lugar/municipio, formato de interés, número de invitados, mensaje.
 - Facebook.
 - Microcopy de coordinación ✅ (ejemplo de tono): «Hola, Ana. Llegamos a las 19:00 para montar; tocamos de 20:00 a 23:00.»
 
@@ -140,5 +140,5 @@ Ver `docs/sistema-de-diseno/components/SelectorSetlist/README.md`. Herramienta p
 - [ ] Paquetes y precios (Acoustic: por definir). Por defecto no publicar precios.
 - [ ] Testimonios reales con permiso (nunca inventados).
 - [ ] Confirmar a Manuel en Rondalla y Coro.
-- [ ] Aviso de privacidad si se agrega formulario.
+- [ ] Aviso de privacidad: domicilio y correo del responsable (Enrique) y dominio del sitio, marcados [POR CONFIRMAR] en `docs/legal/`.
 - [ ] Versiones corta, una tinta y sello sobre oscuro de los formatos que no son `music` (subirlas a `assets/logos/<formato>/` si se necesitan).
