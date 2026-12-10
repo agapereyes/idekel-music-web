@@ -1,0 +1,46 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,800&display=swap">
+<style>
+  body { margin: 0; background: var(--surface); }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; background: var(--surface); }
+  .cover svg { position: absolute; left: 0; top: 0; width: 960px; height: 288px; display: block; }
+  .banda { fill: var(--banda); }
+  .music { fill: var(--music); }
+  .coro { fill: var(--coro); }
+  .rondalla { fill: var(--rondalla); }
+  .cuerda { fill: var(--hueso); }
+  .text { position: absolute; left: 48px; bottom: 40px; max-width: 440px; display: flex; flex-direction: column; gap: 12px; }
+  .name { margin: 0; font-family: var(--font-display); font-stretch: 82%; font-weight: 800; font-size: 104px; line-height: 0.92; letter-spacing: -0.015em; color: var(--ink); }
+  .tag { margin: 0; font-family: var(--font-text); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <svg viewBox="0 0 960 288" aria-hidden="true">
+    <!--
+      blocks: banda 384×288 (tall slab), then a strip of unequal bands 96 wide at the right edge: music 96×120, coro 96×96, rondalla 96×72; radius-none
+      arrangement: one tall slab with a strip of unequal bands bleeding off the right edge, from x = 480
+      pattern: stripes — five thick strings (cuerda-gruesa 14, cuerda-gruesa-paso 38) in hueso, the third vibrating as a square wave in music, because the README says "solo una vibra, con la forma del formato y en su color"
+      steps: space-8 (72) from the slab top to the first string, cuerda-gruesa 14, cuerda-gruesa-paso 38, square wave amplitude 12 and period 63 (the live line); radius-none everywhere
+    -->
+    <rect class="banda" x="480" y="0" width="384" height="288"></rect>
+    <rect class="music" x="864" y="0" width="96" height="120"></rect>
+    <rect class="coro" x="864" y="120" width="96" height="96"></rect>
+    <rect class="rondalla" x="864" y="216" width="96" height="72"></rect>
+    <rect class="cuerda" x="480" y="65" width="480" height="14"></rect>
+    <rect class="cuerda" x="480" y="103" width="480" height="14"></rect>
+    <path class="music" fill-rule="evenodd" d="M518.5 176.1 L518.5 151.9 L536.0 151.9 L536.0 176.1 L581.5 176.1 L581.5 151.9 L599.0 151.9 L599.0 176.1 L644.5 176.1 L644.5 151.9 L662.0 151.9 L662.0 176.1 L707.5 176.1 L707.5 151.9 L725.0 151.9 L725.0 176.1 L770.5 176.1 L770.5 151.9 L788.0 151.9 L788.0 176.1 L833.5 176.1 L833.5 151.9 L851.0 151.9 L851.0 176.1 L864.0 176.1 L864.0 137.9 L819.5 137.9 L819.5 162.1 L802.0 162.1 L802.0 137.9 L756.5 137.9 L756.5 162.1 L739.0 162.1 L739.0 137.9 L693.5 137.9 L693.5 162.1 L676.0 162.1 L676.0 137.9 L630.5 137.9 L630.5 162.1 L613.0 162.1 L613.0 137.9 L567.5 137.9 L567.5 162.1 L550.0 162.1 L550.0 137.9 L504.5 137.9 L504.5 162.1 L487.0 162.1 L487.0 137.9 L480.0 137.9 L480.0 176.1Z"></path>
+    <rect class="cuerda" x="480" y="179" width="480" height="14"></rect>
+    <rect class="cuerda" x="480" y="217" width="480" height="14"></rect>
+  </svg>
+  <div class="text">
+    <p class="name">Idekel<br>Music</p>
+    <p class="tag">Emoción que nos une.</p>
+  </div>
+</div>
+</body>
+</html>

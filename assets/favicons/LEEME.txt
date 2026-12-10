@@ -1,0 +1,14 @@
+Idekel Music · favicon e iconos de app
+
+Una carpeta por formato (music es el sitio principal). Copia el contenido de la carpeta a la raíz del sitio y pega head.html dentro de <head>.
+
+16 × 16   favicon-16x16.png      Pestañas del navegador de escritorio
+32 × 32   favicon-32x32.png      Barra de tareas y pantallas de alta resolución
+48 × 48   favicon-48x48.png      Resultados de búsqueda de Google en móvil
+16/32/48  favicon.ico            Los tres tamaños en un solo archivo
+180 × 180 apple-touch-icon.png   Icono táctil de Apple (iPhone y iPad)
+192 × 192 android-chrome-192x192.png  Android y aplicación web (PWA)
+512 × 512 android-chrome-512x512.png  PWA, pantalla de arranque y tiendas
+vector    favicon.svg            Navegadores que aceptan SVG
+
+Reglas: cuadrado, fondo del color del formato y solo la línea que vibra (sin «idekel» ni texto). Línea en tinta; en hueso sobre regional y rondalla. De 16 a 48 px la línea está dibujada en la retícula de pixeles: más gruesa y con menos ondas. Desde 180 px deja margen para las máscaras redondeadas de iOS y Android.

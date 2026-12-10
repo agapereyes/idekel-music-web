@@ -1,0 +1,817 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-10-23T17:54:27Z"
+ },
+ "title": "Idekel Music",
+ "namespace": "IdekelMusic",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logotipo",
+  "Corta",
+  "Sello",
+  "Linea",
+  "Favicon",
+  "Sangre",
+  "Aplicaciones"
+ ],
+ "assetGroups": {
+  "Logotipo": {
+   "name": "Logotipo",
+   "tile": "l",
+   "order": [
+    "logo-music-negro.svg",
+    "logo-music-blanco.svg",
+    "logo-music-claro.svg",
+    "logo-music-oscuro.svg",
+    "logo-live-negro.svg",
+    "logo-acoustic-negro.svg",
+    "logo-regional-negro.svg",
+    "logo-rondalla-negro.svg",
+    "logo-coro-negro.svg",
+    "logo-live-claro.svg",
+    "logo-acoustic-claro.svg",
+    "logo-regional-claro.svg",
+    "logo-rondalla-claro.svg",
+    "logo-coro-claro.svg",
+    "logo-live-oscuro.svg",
+    "logo-acoustic-oscuro.svg",
+    "logo-regional-oscuro.svg",
+    "logo-rondalla-oscuro.svg",
+    "logo-coro-oscuro.svg",
+    "logo-music-encolor.svg",
+    "logo-live-encolor.svg",
+    "logo-acoustic-encolor.svg",
+    "logo-regional-encolor.svg",
+    "logo-rondalla-encolor.svg",
+    "logo-coro-encolor.svg"
+   ],
+   "files": {
+    "logo-music-negro.svg": {
+     "name": "logo-music-negro.svg",
+     "blob": "a9d16f4466abcd19cf88aaed9c494161",
+     "size": 22841,
+     "type": "image/svg+xml"
+    },
+    "logo-music-blanco.svg": {
+     "name": "logo-music-blanco.svg",
+     "blob": "7dce78c04f6f7848cceb1fce6c0e0cd3",
+     "size": 22841,
+     "type": "image/svg+xml"
+    },
+    "logo-music-claro.svg": {
+     "name": "logo-music-claro.svg",
+     "blob": "bae7bb7f03fb53343446dbe2cba2b7c8",
+     "size": 22888,
+     "type": "image/svg+xml"
+    },
+    "logo-music-oscuro.svg": {
+     "name": "logo-music-oscuro.svg",
+     "blob": "1deee8140af9ae822b0fb3fa4f1872a9",
+     "size": 22888,
+     "type": "image/svg+xml"
+    },
+    "logo-live-negro.svg": {
+     "name": "logo-live-negro.svg",
+     "blob": "1dd61b6bc98654f3469eaa27d61bdd9c",
+     "size": 22502,
+     "type": "image/svg+xml"
+    },
+    "logo-acoustic-negro.svg": {
+     "name": "logo-acoustic-negro.svg",
+     "blob": "85762a18cdd00a0ec76aef2c3494cf32",
+     "size": 114139,
+     "type": "image/svg+xml"
+    },
+    "logo-rondalla-negro.svg": {
+     "name": "logo-rondalla-negro.svg",
+     "blob": "c671c4f4fc2cb805b493ed4597219124",
+     "size": 26703,
+     "type": "image/svg+xml"
+    },
+    "logo-coro-negro.svg": {
+     "name": "logo-coro-negro.svg",
+     "blob": "b7a54f4cbe3977daaf341e1239f72350",
+     "size": 25247,
+     "type": "image/svg+xml"
+    },
+    "logo-live-claro.svg": {
+     "name": "logo-live-claro.svg",
+     "blob": "4aa3b68c696912107554279eb1313a30",
+     "size": 22549,
+     "type": "image/svg+xml"
+    },
+    "logo-acoustic-claro.svg": {
+     "name": "logo-acoustic-claro.svg",
+     "blob": "8ca1a5b3697868eaffe8d6c7428fda49",
+     "size": 114186,
+     "type": "image/svg+xml"
+    },
+    "logo-rondalla-claro.svg": {
+     "name": "logo-rondalla-claro.svg",
+     "blob": "406748d20aed7108223cb75d3e1e966c",
+     "size": 26750,
+     "type": "image/svg+xml"
+    },
+    "logo-coro-claro.svg": {
+     "name": "logo-coro-claro.svg",
+     "blob": "37c9556f0bc4010ff9a07b59270d1ac0",
+     "size": 25294,
+     "type": "image/svg+xml"
+    },
+    "logo-live-oscuro.svg": {
+     "name": "logo-live-oscuro.svg",
+     "blob": "10511ff20780e0249276c9589814606b",
+     "size": 22549,
+     "type": "image/svg+xml"
+    },
+    "logo-acoustic-oscuro.svg": {
+     "name": "logo-acoustic-oscuro.svg",
+     "blob": "ec32bd8817f1df8d7b76dcc86b11469d",
+     "size": 114186,
+     "type": "image/svg+xml"
+    },
+    "logo-rondalla-oscuro.svg": {
+     "name": "logo-rondalla-oscuro.svg",
+     "blob": "85d27c5c3994e6d36d76e3567e37a174",
+     "size": 26750,
+     "type": "image/svg+xml"
+    },
+    "logo-coro-oscuro.svg": {
+     "name": "logo-coro-oscuro.svg",
+     "blob": "f8bf2429ba611d6b5ac512b59222b183",
+     "size": 25294,
+     "type": "image/svg+xml"
+    },
+    "logo-music-encolor.svg": {
+     "name": "logo-music-encolor.svg",
+     "blob": "200b4a2462839057fb382e92432c70d8",
+     "size": 22888,
+     "type": "image/svg+xml"
+    },
+    "logo-live-encolor.svg": {
+     "name": "logo-live-encolor.svg",
+     "blob": "4c8a8d7c3b2e2d2a69764b31e751f363",
+     "size": 22549,
+     "type": "image/svg+xml"
+    },
+    "logo-acoustic-encolor.svg": {
+     "name": "logo-acoustic-encolor.svg",
+     "blob": "46a84756b48e105e7b736dc7e8f1f0da",
+     "size": 114186,
+     "type": "image/svg+xml"
+    },
+    "logo-rondalla-encolor.svg": {
+     "name": "logo-rondalla-encolor.svg",
+     "blob": "58e282ac659a035666705b0bbe93f7cf",
+     "size": 26750,
+     "type": "image/svg+xml"
+    },
+    "logo-coro-encolor.svg": {
+     "name": "logo-coro-encolor.svg",
+     "blob": "869205ed6705595347461f3505cc387f",
+     "size": 25294,
+     "type": "image/svg+xml"
+    },
+    "logo-regional-negro.svg": {
+     "name": "logo-regional-negro.svg",
+     "blob": "4f9a0d4ae06dd1fd9828ab3464d8c79a",
+     "size": 24551,
+     "type": "image/svg+xml"
+    },
+    "logo-regional-claro.svg": {
+     "name": "logo-regional-claro.svg",
+     "blob": "0bab0e74c51b14e926f79731ff9a6b79",
+     "size": 24598,
+     "type": "image/svg+xml"
+    },
+    "logo-regional-oscuro.svg": {
+     "name": "logo-regional-oscuro.svg",
+     "blob": "d563600bcf6bc46f7609e17a73ff5146",
+     "size": 24598,
+     "type": "image/svg+xml"
+    },
+    "logo-regional-encolor.svg": {
+     "name": "logo-regional-encolor.svg",
+     "blob": "043d7c8c281a7d3c2df8c85d4bb07ec0",
+     "size": 24598,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Corta": {
+   "name": "Corta",
+   "tile": "m",
+   "order": [
+    "corto-music-negro.svg",
+    "corto-live-negro.svg",
+    "corto-acoustic-negro.svg",
+    "corto-regional-negro.svg",
+    "corto-rondalla-negro.svg",
+    "corto-coro-negro.svg",
+    "corto-music-claro.svg",
+    "corto-live-claro.svg",
+    "corto-acoustic-claro.svg",
+    "corto-regional-claro.svg",
+    "corto-rondalla-claro.svg",
+    "corto-coro-claro.svg",
+    "corto-music-oscuro.svg",
+    "corto-live-oscuro.svg",
+    "corto-acoustic-oscuro.svg",
+    "corto-regional-oscuro.svg",
+    "corto-rondalla-oscuro.svg",
+    "corto-coro-oscuro.svg"
+   ],
+   "files": {
+    "corto-music-negro.svg": {
+     "name": "corto-music-negro.svg",
+     "blob": "07af3b55b66d21fdf04f6de1ce0a99bb",
+     "size": 15922,
+     "type": "image/svg+xml"
+    },
+    "corto-live-negro.svg": {
+     "name": "corto-live-negro.svg",
+     "blob": "b02d9afc27059ca71d8efae5de0b18a7",
+     "size": 15583,
+     "type": "image/svg+xml"
+    },
+    "corto-acoustic-negro.svg": {
+     "name": "corto-acoustic-negro.svg",
+     "blob": "8edebb8baad0a91d506d5457d4e347e2",
+     "size": 107210,
+     "type": "image/svg+xml"
+    },
+    "corto-rondalla-negro.svg": {
+     "name": "corto-rondalla-negro.svg",
+     "blob": "d8e1c4cd481d029dfb26cca639208b55",
+     "size": 19776,
+     "type": "image/svg+xml"
+    },
+    "corto-coro-negro.svg": {
+     "name": "corto-coro-negro.svg",
+     "blob": "76f061c3a4bab64744e065e521ae4521",
+     "size": 18328,
+     "type": "image/svg+xml"
+    },
+    "corto-music-claro.svg": {
+     "name": "corto-music-claro.svg",
+     "blob": "42e1d2b6dfe57b434bfbb445d696ad2b",
+     "size": 15969,
+     "type": "image/svg+xml"
+    },
+    "corto-live-claro.svg": {
+     "name": "corto-live-claro.svg",
+     "blob": "0d6da8d62b7b6eb061f8a12ed0e6b914",
+     "size": 15630,
+     "type": "image/svg+xml"
+    },
+    "corto-acoustic-claro.svg": {
+     "name": "corto-acoustic-claro.svg",
+     "blob": "8bd4f9336de3d2c4c1a2d18ec6bc9758",
+     "size": 107257,
+     "type": "image/svg+xml"
+    },
+    "corto-rondalla-claro.svg": {
+     "name": "corto-rondalla-claro.svg",
+     "blob": "cbd4bf2b8d5321b669a36300f97fdedc",
+     "size": 19823,
+     "type": "image/svg+xml"
+    },
+    "corto-coro-claro.svg": {
+     "name": "corto-coro-claro.svg",
+     "blob": "1f0a0e3d73fad10a40507f525f268ea4",
+     "size": 18375,
+     "type": "image/svg+xml"
+    },
+    "corto-music-oscuro.svg": {
+     "name": "corto-music-oscuro.svg",
+     "blob": "23d81d967c34c48dff01ae436e11e3c8",
+     "size": 15969,
+     "type": "image/svg+xml"
+    },
+    "corto-live-oscuro.svg": {
+     "name": "corto-live-oscuro.svg",
+     "blob": "69a2bd7e3df3362700107442cc6d8227",
+     "size": 15630,
+     "type": "image/svg+xml"
+    },
+    "corto-acoustic-oscuro.svg": {
+     "name": "corto-acoustic-oscuro.svg",
+     "blob": "cf0ad381b9ccfc6d69d54e7c822d0184",
+     "size": 107257,
+     "type": "image/svg+xml"
+    },
+    "corto-rondalla-oscuro.svg": {
+     "name": "corto-rondalla-oscuro.svg",
+     "blob": "7fecc294dd820c0c8ae897f5c0148eaa",
+     "size": 19823,
+     "type": "image/svg+xml"
+    },
+    "corto-coro-oscuro.svg": {
+     "name": "corto-coro-oscuro.svg",
+     "blob": "9aade5cc96c5c50cad7f16f89851d140",
+     "size": 18375,
+     "type": "image/svg+xml"
+    },
+    "corto-regional-negro.svg": {
+     "name": "corto-regional-negro.svg",
+     "blob": "fa58c66b602807e60ab2a7ac99422a8d",
+     "size": 17624,
+     "type": "image/svg+xml"
+    },
+    "corto-regional-claro.svg": {
+     "name": "corto-regional-claro.svg",
+     "blob": "4d0ce6847f17ba09c0abc1ce0c9ae93e",
+     "size": 17671,
+     "type": "image/svg+xml"
+    },
+    "corto-regional-oscuro.svg": {
+     "name": "corto-regional-oscuro.svg",
+     "blob": "4d29dce2cb60b9abf938d9bfcf88d324",
+     "size": 17671,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Sello": {
+   "name": "Sello",
+   "tile": "s",
+   "order": [
+    "sello-music-negro.svg",
+    "sello-live-negro.svg",
+    "sello-acoustic-negro.svg",
+    "sello-regional-negro.svg",
+    "sello-rondalla-negro.svg",
+    "sello-coro-negro.svg",
+    "sello-music-blanco.svg",
+    "sello-music-claro.svg",
+    "sello-live-claro.svg",
+    "sello-acoustic-claro.svg",
+    "sello-regional-claro.svg",
+    "sello-rondalla-claro.svg",
+    "sello-coro-claro.svg",
+    "sello-music-oscuro.svg",
+    "sello-live-oscuro.svg",
+    "sello-acoustic-oscuro.svg",
+    "sello-regional-oscuro.svg",
+    "sello-rondalla-oscuro.svg",
+    "sello-coro-oscuro.svg"
+   ],
+   "files": {
+    "sello-music-negro.svg": {
+     "name": "sello-music-negro.svg",
+     "blob": "95bfa8c185a231934e9f409ad9fbf76a",
+     "size": 9237,
+     "type": "image/svg+xml"
+    },
+    "sello-live-negro.svg": {
+     "name": "sello-live-negro.svg",
+     "blob": "7170fc3b1773c76afecf72554ad591ba",
+     "size": 8408,
+     "type": "image/svg+xml"
+    },
+    "sello-acoustic-negro.svg": {
+     "name": "sello-acoustic-negro.svg",
+     "blob": "8fd27aa847adf662ad6bb66ff26ec96e",
+     "size": 22559,
+     "type": "image/svg+xml"
+    },
+    "sello-rondalla-negro.svg": {
+     "name": "sello-rondalla-negro.svg",
+     "blob": "842068e27e8908ee9ef46636ea5a968f",
+     "size": 10896,
+     "type": "image/svg+xml"
+    },
+    "sello-coro-negro.svg": {
+     "name": "sello-coro-negro.svg",
+     "blob": "30b4fccb05696eb95b8b736138d40679",
+     "size": 10075,
+     "type": "image/svg+xml"
+    },
+    "sello-music-blanco.svg": {
+     "name": "sello-music-blanco.svg",
+     "blob": "016e9a3fc4f006fa46ef8b6a9406a3d6",
+     "size": 9237,
+     "type": "image/svg+xml"
+    },
+    "sello-music-claro.svg": {
+     "name": "sello-music-claro.svg",
+     "blob": "05857afee49225bdc4e875c7ec37433e",
+     "size": 9252,
+     "type": "image/svg+xml"
+    },
+    "sello-live-claro.svg": {
+     "name": "sello-live-claro.svg",
+     "blob": "ee9e4fb336c1a4d0927f9abf91805e5f",
+     "size": 8423,
+     "type": "image/svg+xml"
+    },
+    "sello-acoustic-claro.svg": {
+     "name": "sello-acoustic-claro.svg",
+     "blob": "f4ce3447bdf50f5524a271771d76343b",
+     "size": 22574,
+     "type": "image/svg+xml"
+    },
+    "sello-rondalla-claro.svg": {
+     "name": "sello-rondalla-claro.svg",
+     "blob": "681193fb1c1e27f25b155a9ee838f1df",
+     "size": 10911,
+     "type": "image/svg+xml"
+    },
+    "sello-coro-claro.svg": {
+     "name": "sello-coro-claro.svg",
+     "blob": "756d6b417fd7949055bede04cd7e8ce2",
+     "size": 10090,
+     "type": "image/svg+xml"
+    },
+    "sello-music-oscuro.svg": {
+     "name": "sello-music-oscuro.svg",
+     "blob": "ffdd7257204b7ee03ccb1560c32d26df",
+     "size": 9252,
+     "type": "image/svg+xml"
+    },
+    "sello-live-oscuro.svg": {
+     "name": "sello-live-oscuro.svg",
+     "blob": "ef901281f1f00c3664a072b13370561a",
+     "size": 8423,
+     "type": "image/svg+xml"
+    },
+    "sello-acoustic-oscuro.svg": {
+     "name": "sello-acoustic-oscuro.svg",
+     "blob": "908fc1374e24c20f5727e964b3ef7ce5",
+     "size": 22574,
+     "type": "image/svg+xml"
+    },
+    "sello-rondalla-oscuro.svg": {
+     "name": "sello-rondalla-oscuro.svg",
+     "blob": "ec4b60b76053d47512874b214ede21e0",
+     "size": 10911,
+     "type": "image/svg+xml"
+    },
+    "sello-coro-oscuro.svg": {
+     "name": "sello-coro-oscuro.svg",
+     "blob": "606f2f0a9cde237e44410562f10c6886",
+     "size": 10090,
+     "type": "image/svg+xml"
+    },
+    "sello-regional-negro.svg": {
+     "name": "sello-regional-negro.svg",
+     "blob": "7bda9ab69a711728c5187fd13b32027f",
+     "size": 10558,
+     "type": "image/svg+xml"
+    },
+    "sello-regional-claro.svg": {
+     "name": "sello-regional-claro.svg",
+     "blob": "7e560eee1906d60ee98048127d7f350c",
+     "size": 10573,
+     "type": "image/svg+xml"
+    },
+    "sello-regional-oscuro.svg": {
+     "name": "sello-regional-oscuro.svg",
+     "blob": "7b47eb1d3f25d901ad46fc63f82016ed",
+     "size": 10573,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Linea": {
+   "name": "Linea",
+   "tile": "xs",
+   "order": [
+    "linea-music-negro.svg",
+    "linea-live-negro.svg",
+    "linea-acoustic-negro.svg",
+    "linea-regional-negro.svg",
+    "linea-rondalla-negro.svg",
+    "linea-coro-negro.svg"
+   ],
+   "files": {
+    "linea-music-negro.svg": {
+     "name": "linea-music-negro.svg",
+     "blob": "d40ce475be238cc669c60503c334b62d",
+     "size": 235,
+     "type": "image/svg+xml"
+    },
+    "linea-live-negro.svg": {
+     "name": "linea-live-negro.svg",
+     "blob": "7db19ed71c4690f47d508b8876d5d298",
+     "size": 429,
+     "type": "image/svg+xml"
+    },
+    "linea-acoustic-negro.svg": {
+     "name": "linea-acoustic-negro.svg",
+     "blob": "e91aed2b40365f1bfc8982be2e6d74a3",
+     "size": 10958,
+     "type": "image/svg+xml"
+    },
+    "linea-rondalla-negro.svg": {
+     "name": "linea-rondalla-negro.svg",
+     "blob": "eab1cf74e4758306b2c4822d821f013f",
+     "size": 695,
+     "type": "image/svg+xml"
+    },
+    "linea-coro-negro.svg": {
+     "name": "linea-coro-negro.svg",
+     "blob": "f962bf772455ad432773df7f8693025f",
+     "size": 1505,
+     "type": "image/svg+xml"
+    },
+    "linea-regional-negro.svg": {
+     "name": "linea-regional-negro.svg",
+     "blob": "7830b6737672c244349a5244eaf154ea",
+     "size": 306,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Sangre": {
+   "name": "Sangre",
+   "tile": "l",
+   "order": [
+    "sangre-music-claro.svg",
+    "sangre-live-claro.svg",
+    "sangre-acoustic-claro.svg",
+    "sangre-regional-claro.svg",
+    "sangre-rondalla-claro.svg",
+    "sangre-coro-claro.svg"
+   ],
+   "files": {
+    "sangre-music-claro.svg": {
+     "name": "sangre-music-claro.svg",
+     "blob": "b29b5e019210e96783aaca168eea9584",
+     "size": 15982,
+     "type": "image/svg+xml"
+    },
+    "sangre-live-claro.svg": {
+     "name": "sangre-live-claro.svg",
+     "blob": "42b917bddc0ede4daac6fe7b2bbf8990",
+     "size": 17317,
+     "type": "image/svg+xml"
+    },
+    "sangre-acoustic-claro.svg": {
+     "name": "sangre-acoustic-claro.svg",
+     "blob": "778aee3ede6a558f4a120e3d0bad0945",
+     "size": 280147,
+     "type": "image/svg+xml"
+    },
+    "sangre-rondalla-claro.svg": {
+     "name": "sangre-rondalla-claro.svg",
+     "blob": "fa3c5931bf1e0636e53ed1757bbb7012",
+     "size": 25004,
+     "type": "image/svg+xml"
+    },
+    "sangre-coro-claro.svg": {
+     "name": "sangre-coro-claro.svg",
+     "blob": "bb06a9e92ead93ff7f1b9ec9e11d345a",
+     "size": 25724,
+     "type": "image/svg+xml"
+    },
+    "sangre-regional-claro.svg": {
+     "name": "sangre-regional-claro.svg",
+     "blob": "b0e88c85b153d0fb8390a3db6d5a8f2b",
+     "size": 18506,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Aplicaciones": {
+   "name": "Aplicaciones",
+   "tile": "l",
+   "order": [
+    "favicon-sistema.webp",
+    "versiones.webp",
+    "sangre.webp",
+    "fotografia.webp",
+    "posts.webp",
+    "historias.webp",
+    "lona-cot2.webp",
+    "setlist.webp",
+    "tarjetas.webp",
+    "carta.webp",
+    "carpeta-rider.webp",
+    "etiquetas.webp",
+    "escenario.webp",
+    "instrumentos.webp",
+    "mercancia.webp",
+    "stickers.webp",
+    "puas.webp",
+    "app.webp"
+   ],
+   "files": {
+    "versiones.webp": {
+     "name": "versiones.webp",
+     "blob": "f1b0bad2a58d7879e8c888ca250dec04",
+     "size": 136124,
+     "type": "image/webp"
+    },
+    "sangre.webp": {
+     "name": "sangre.webp",
+     "blob": "67697fd2bd92ce8cd6294e02024fef88",
+     "size": 43252,
+     "type": "image/webp"
+    },
+    "fotografia.webp": {
+     "name": "fotografia.webp",
+     "blob": "c4414b0b91be0154b4ba2b52f23ebcd7",
+     "size": 87066,
+     "type": "image/webp"
+    },
+    "posts.webp": {
+     "name": "posts.webp",
+     "blob": "b6817a3b8ebb28f8d15f0370776c24f3",
+     "size": 82884,
+     "type": "image/webp"
+    },
+    "historias.webp": {
+     "name": "historias.webp",
+     "blob": "79631cf45711059e13be4d0f3abefd73",
+     "size": 69124,
+     "type": "image/webp"
+    },
+    "lona-cot2.webp": {
+     "name": "lona-cot2.webp",
+     "blob": "759ba08acd9e5abfe225104a1301829d",
+     "size": 74844,
+     "type": "image/webp"
+    },
+    "setlist.webp": {
+     "name": "setlist.webp",
+     "blob": "434a72c4bbc5320bd7ab432d5de2287d",
+     "size": 32434,
+     "type": "image/webp"
+    },
+    "tarjetas.webp": {
+     "name": "tarjetas.webp",
+     "blob": "5bfa6168fcf2bd859defacb59795d35e",
+     "size": 26676,
+     "type": "image/webp"
+    },
+    "carta.webp": {
+     "name": "carta.webp",
+     "blob": "d34edd6ef3477bed82e463059b866623",
+     "size": 42104,
+     "type": "image/webp"
+    },
+    "carpeta-rider.webp": {
+     "name": "carpeta-rider.webp",
+     "blob": "ce83cea2452fb8b72f78797e55ae78a3",
+     "size": 54050,
+     "type": "image/webp"
+    },
+    "etiquetas.webp": {
+     "name": "etiquetas.webp",
+     "blob": "007f8efd51abd86b7d9f627b8ed60eb3",
+     "size": 12088,
+     "type": "image/webp"
+    },
+    "escenario.webp": {
+     "name": "escenario.webp",
+     "blob": "4bea3c2ce9c4d6462a8afd9221b60438",
+     "size": 26656,
+     "type": "image/webp"
+    },
+    "instrumentos.webp": {
+     "name": "instrumentos.webp",
+     "blob": "a4095259873915187dc86b3b691d1a6c",
+     "size": 25244,
+     "type": "image/webp"
+    },
+    "mercancia.webp": {
+     "name": "mercancia.webp",
+     "blob": "7c107a01e43cd13ef69ddf60da4a9e45",
+     "size": 24440,
+     "type": "image/webp"
+    },
+    "stickers.webp": {
+     "name": "stickers.webp",
+     "blob": "bb5355d1f8ea5831bc90eaf3101c8f93",
+     "size": 37916,
+     "type": "image/webp"
+    },
+    "puas.webp": {
+     "name": "puas.webp",
+     "blob": "3351a688c6b4c761529f0c84313be4b0",
+     "size": 18892,
+     "type": "image/webp"
+    },
+    "app.webp": {
+     "name": "app.webp",
+     "blob": "6da3e3d79ca268cf72b9567c821ac997",
+     "size": 77112,
+     "type": "image/webp"
+    },
+    "favicon-sistema.webp": {
+     "name": "favicon-sistema.webp",
+     "blob": "6df656ab93391227ef5601bce5a03dfc",
+     "size": 57488,
+     "type": "image/webp"
+    }
+   }
+  },
+  "Favicon": {
+   "name": "Favicon",
+   "tile": "s",
+   "order": [
+    "favicon-music-512.png",
+    "favicon-music.svg",
+    "favicon-live-512.png",
+    "favicon-live.svg",
+    "favicon-acoustic-512.png",
+    "favicon-acoustic.svg",
+    "favicon-regional-512.png",
+    "favicon-regional.svg",
+    "favicon-rondalla-512.png",
+    "favicon-rondalla.svg",
+    "favicon-coro-512.png",
+    "favicon-coro.svg"
+   ],
+   "files": {
+    "favicon-music-512.png": {
+     "name": "favicon-music-512.png",
+     "blob": "273520e238c4943a4224339b53a381de",
+     "size": 1958,
+     "type": "image/png"
+    },
+    "favicon-music.svg": {
+     "name": "favicon-music.svg",
+     "blob": "237d9f7c07586da1908294c4f1913684",
+     "size": 237,
+     "type": "image/svg+xml"
+    },
+    "favicon-live-512.png": {
+     "name": "favicon-live-512.png",
+     "blob": "b1c2275e404376ac4d682c02c006588a",
+     "size": 2088,
+     "type": "image/png"
+    },
+    "favicon-live.svg": {
+     "name": "favicon-live.svg",
+     "blob": "3411ea6c90d8a393d4edcdbb1c1cb505",
+     "size": 393,
+     "type": "image/svg+xml"
+    },
+    "favicon-acoustic-512.png": {
+     "name": "favicon-acoustic-512.png",
+     "blob": "4084fd09d33a29b80104817bbbd09688",
+     "size": 8515,
+     "type": "image/png"
+    },
+    "favicon-acoustic.svg": {
+     "name": "favicon-acoustic.svg",
+     "blob": "2a3adcd5c81c90bb8638b5164f5d757c",
+     "size": 17243,
+     "type": "image/svg+xml"
+    },
+    "favicon-regional-512.png": {
+     "name": "favicon-regional-512.png",
+     "blob": "606de54385aaafe798c3bc04c1fe2c77",
+     "size": 10462,
+     "type": "image/png"
+    },
+    "favicon-regional.svg": {
+     "name": "favicon-regional.svg",
+     "blob": "5ab04e0f862740468ec27f700cdab284",
+     "size": 393,
+     "type": "image/svg+xml"
+    },
+    "favicon-rondalla-512.png": {
+     "name": "favicon-rondalla-512.png",
+     "blob": "df67a24f5cc0c0ac03e6161b8b07de0d",
+     "size": 2261,
+     "type": "image/png"
+    },
+    "favicon-rondalla.svg": {
+     "name": "favicon-rondalla.svg",
+     "blob": "9639ccf6f7988360f247ac5794bf9fca",
+     "size": 549,
+     "type": "image/svg+xml"
+    },
+    "favicon-coro-512.png": {
+     "name": "favicon-coro-512.png",
+     "blob": "4f09c89d1365d4270035c7a63db699e9",
+     "size": 5317,
+     "type": "image/png"
+    },
+    "favicon-coro.svg": {
+     "name": "favicon-coro.svg",
+     "blob": "acbeb4b216f87094f3b6614e1bffbcf0",
+     "size": 1615,
+     "type": "image/svg+xml"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "sections": []
+ },
+ "lastChange": {
+  "by": "David",
+  "at": "2026-10-30T17:55:00Z",
+  "via": "Claude",
+  "note": "Se elimina el isotipo archivado (no vigente)"
+ }
+}
