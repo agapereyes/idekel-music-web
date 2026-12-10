@@ -32,9 +32,10 @@ Nota: las imágenes de `docs/sistema-de-diseno/README.md` apuntan a `/_blob/...`
 
 Para los demás formatos faltan aquí la versión corta, las de una tinta y el sello sobre oscuro: si las necesitas, pide al dueño que las agregue (están en su Drive, carpeta `Idekel_Music`). Nunca las recompongas con texto.
 
-## Stack (propuesto; confirmar con el dueño)
+## Stack (decidido por el dueño: el mismo en los tres sitios)
 
-- **Angular** (última versión estable) con **SSR/prerender**, componentes *standalone*, SCSS. Es el stack del equipo. Si el dueño pide un generador estático más simple, sigue su instrucción.
+- **Angular** (última versión estable) con **SSR/prerender** (`@angular/ssr`), componentes *standalone*, SCSS. Es el mismo stack de los sitios de Idekel y Bilateral.
+- **Angular Material** solo para componentes interactivos (formulario, menú móvil, diálogos y, en fase 2, el selector de setlist), con tema de Idekel Music: `tinta`/`hueso`, acento `music` #FF4F1F con texto `on-accent`, Archivo y DM Mono, y **todas las esquinas rectas** (`radius-none`).
 - Fuentes: Google Fonts `https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=DM+Mono:wght@400;500&display=swap` (o autoalojadas con `@fontsource`).
 - Tokens desde `docs/sistema-de-diseno/tokens.json`.
 

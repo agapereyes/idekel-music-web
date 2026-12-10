@@ -126,7 +126,7 @@ Ver `docs/sistema-de-diseno/components/SelectorSetlist/README.md`. Herramienta p
 
 ## 7. Requisitos técnicos
 
-- Angular con SSR/prerender (por confirmar), mobile-first (la mayoría llega desde Facebook y WhatsApp en el celular).
+- Angular con SSR/prerender y Angular Material con tema de marca (mismo stack que los sitios de Idekel y Bilateral), mobile-first (la mayoría llega desde Facebook y WhatsApp en el celular).
 - SEO local: títulos tipo «Idekel Rondalla · Serenatas en Guadalajara», descripción por página, Open Graph por formato, `sitemap.xml`, datos estructurados `MusicGroup` (sin inventar reseñas).
 - Favicons: copiar el contenido de `assets/favicons/music/` a la raíz pública y pegar `head.html` en `<head>`.
 - Imágenes AVIF/WebP, videos incrustados con carga diferida. Lighthouse ≥ 90.
@@ -134,7 +134,7 @@ Ver `docs/sistema-de-diseno/components/SelectorSetlist/README.md`. Herramienta p
 ## 8. Pendientes del dueño
 
 - [ ] Número de celular/WhatsApp y correo de contrataciones.
-- [ ] Dominio, hosting y despliegue; confirmar stack.
+- [ ] Dominio, hosting y despliegue.
 - [ ] Fotos y videos reales por formato (con permiso de quienes aparecen).
 - [ ] Repertorio de muestra por formato (sale del catálogo de la banda).
 - [ ] Paquetes y precios (Acoustic: por definir). Por defecto no publicar precios.
