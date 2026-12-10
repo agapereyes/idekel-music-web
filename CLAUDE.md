@@ -8,6 +8,7 @@ Este repositorio contiene lo necesario para construir el sitio de **Idekel Music
 
 | Ruta | Contenido | Uso |
 |---|---|---|
+| `docs/fotos.md` y `scripts/descargar-fotos.*` | Fotos generadas con Higgsfield: lista, sección, prompt y scripts para descargarlas a `assets/fotos/` | **Ejecuta el script de descarga antes de maquetar** |
 | `docs/legal/` | Aviso de privacidad integral y simplificado, y textos del formulario | Publicar tal cual en `/aviso-de-privacidad` y junto a cada formulario; no reescribir |
 | `docs/brief.md` | Objetivo, públicos, mapa del sitio, contenido por página y pendientes | **Fuente principal** de qué construir |
 | `docs/sistema-de-diseno/README.md` | Sistema de marca completo: plataforma, identificadores, líneas por formato, color, tipografía, cuerdas, fotografía, iconos, retícula, plantillas y «No hacer» | **Reglas que no se rompen** |
