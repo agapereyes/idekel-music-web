@@ -48,7 +48,7 @@ Para los demás formatos faltan aquí la versión corta, las de una tinta y el s
 5. **Cuerdas:** líneas horizontales a sangre, mismo grosor; **solo una vibra**, con la forma y el color del formato. Sin notas musicales ni pentagramas.
 6. **Formas:** esquinas rectas (`radius-none`) en todo, incluidos botones; redondo solo el sello y el avatar.
 7. **Iconos:** rejilla 24 px, trazo 2 px, extremos rectos, una tinta; solo el set base del componente Iconos. Sin emoji ni otras librerías.
-8. **Fotos:** reales, de la banda tocando con público. Mientras no existan, recuadro rayado con la leyenda de la foto que va ahí. **Nunca** fotos de banco.
+8. **Fotos:** se generan con Higgsfield y el dueño las entrega en `assets/fotos/<formato>/`. Las de la banda y los integrantes deben partir de fotos reales de ellos (con su consentimiento); las de ambiente (público, celebraciones, manos e instrumentos) pueden ser generadas. Nunca presentes una imagen generada como un evento o un testimonio real. Mientras no estén, recuadro rayado con la descripción detallada de la foto (sirve de *prompt*), y lista esas descripciones en `docs/fotos-pendientes.md`. **Nunca** fotos de banco.
 9. **No inventes** testimonios, reseñas, precios, fechas ni números de contacto. Lo «por confirmar» va como marcador visible.
 10. **Accesibilidad:** WCAG 2.1 AA. Sobre `live`, `coro` y `rondalla` el texto solo a 24 px o más; datos pequeños en banda de `tinta`. `prefers-reduced-motion` para la cuerda que vibra si se anima.
 

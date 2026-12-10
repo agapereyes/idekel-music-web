@@ -18,7 +18,7 @@ Versión 1 · 10 de diciembre de 2026 · Responsable: David Reyes Uribe (bajista
 | Firma | a VIBRAR |
 | Ciudad | Guadalajara, Jalisco |
 | Facebook | https://www.facebook.com/share/1E7zMaJbqu/ |
-| Celular y WhatsApp | **por confirmar** |
+| Celular y WhatsApp | 33 1193 6710 (Enrique) · enlace `https://wa.me/523311936710` |
 | Correo | **por confirmar** |
 | Dominio | **por confirmar** |
 
@@ -54,7 +54,7 @@ Cada página de formato usa el favicon y `theme-color` de su carpeta en `assets/
 
 ### 5.1 Inicio (`/`)
 
-1. **Héroe:** foto real a sangre de la banda tocando con público (marcador rayado mientras no exista) con banda de `tinta` al pie que lleva las cuerdas y el logotipo completo `idekel-music-logotipo-color-sobre-oscuro.svg`. Titular ✅: «Música que hace sentir, recordar y compartir.» Botón `accent`: «Cotiza por WhatsApp».
+1. **Héroe:** foto a sangre (Higgsfield, ver regla de fotos en `CLAUDE.md`) de la banda tocando con público (marcador rayado mientras no exista) con banda de `tinta` al pie que lleva las cuerdas y el logotipo completo `idekel-music-logotipo-color-sobre-oscuro.svg`. Titular ✅: «Música que hace sentir, recordar y compartir.» Botón `accent`: «Cotiza por WhatsApp».
 2. **Mensaje central** ✅: «La música nos conecta. Los momentos nos unen.» (ruta de mensaje; probar con clientes).
 3. **Cinco formatos** (una tarjeta por formato, cada una con su logotipo, su línea y su color; nunca dos líneas en la misma tarjeta) ✅:
    - Idekel Live: rock, pop y éxitos en español e inglés. Banda completa o versiones acústicas.
@@ -115,7 +115,7 @@ Fotos de integrantes: por confirmar (con permiso de cada uno).
 
 ### 5.4 Contacto (`/contacto`)
 
-- Canal principal: botón de WhatsApp con mensaje prellenado: «Hola, Idekel Music. Quiero cotizar <formato> para <tipo de celebración> el <fecha> en <lugar>.»
+- Canal principal: botón de WhatsApp a 33 1193 6710 (`https://wa.me/523311936710?text=...`) con mensaje prellenado: «Hola, Idekel Music. Quiero cotizar <formato> para <tipo de celebración> el <fecha> en <lugar>.»
 - Formulario opcional (si se agrega, requiere aviso de privacidad): nombre, tipo de celebración, fecha, lugar/municipio, formato de interés, número de invitados, mensaje.
 - Facebook.
 - Microcopy de coordinación ✅ (ejemplo de tono): «Hola, Ana. Llegamos a las 19:00 para montar; tocamos de 20:00 a 23:00.»
@@ -133,9 +133,9 @@ Ver `docs/sistema-de-diseno/components/SelectorSetlist/README.md`. Herramienta p
 
 ## 8. Pendientes del dueño
 
-- [ ] Número de celular/WhatsApp y correo de contrataciones.
+- [ ] Correo de contrataciones.
 - [ ] Dominio, hosting y despliegue.
-- [ ] Fotos y videos reales por formato (con permiso de quienes aparecen).
+- [ ] Fotos por formato generadas con Higgsfield (las de la banda a partir de fotos reales, con consentimiento) y videos reales.
 - [ ] Repertorio de muestra por formato (sale del catálogo de la banda).
 - [ ] Paquetes y precios (Acoustic: por definir). Por defecto no publicar precios.
 - [ ] Testimonios reales con permiso (nunca inventados).
